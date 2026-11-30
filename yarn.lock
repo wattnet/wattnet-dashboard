@@ -884,18 +884,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@maplibre/geojson-vt@npm:^6.3.0":
-  version: 6.3.1
-  resolution: "@maplibre/geojson-vt@npm:6.3.1"
+"@maplibre/geojson-vt@npm:^6.3.1":
+  version: 6.3.3
+  resolution: "@maplibre/geojson-vt@npm:6.3.3"
   dependencies:
     kdbush: ^4.1.0
-  checksum: 40f14313eff8ab1e156c072d1e91cfab12d3303b19d7bf02cf46764358bcfb4dbd159d330f416bfc46a77b5dba27a8d18cc262631f6017736b03e869b475efed
+  checksum: db2e7f9d6289a279503416cd75be9be3a6df831eaa5191a159fa381c4b191e768ed1f7dd36de638a009001b882ea2603f76082161c050f04a3072786aee75b5a
   languageName: node
   linkType: hard
 
-"@maplibre/maplibre-gl-style-spec@npm:^26.6.0":
-  version: 26.8.0
-  resolution: "@maplibre/maplibre-gl-style-spec@npm:26.8.0"
+"@maplibre/maplibre-gl-style-spec@npm:^26.8.0":
+  version: 26.11.0
+  resolution: "@maplibre/maplibre-gl-style-spec@npm:26.11.0"
   dependencies:
     "@mapbox/jsonlint-lines-primitives": ^2.0.3
     "@mapbox/unitbezier": ^1.0.0
@@ -907,7 +907,7 @@ __metadata:
     gl-style-format: dist/gl-style-format.mjs
     gl-style-migrate: dist/gl-style-migrate.mjs
     gl-style-validate: dist/gl-style-validate.mjs
-  checksum: f6eda2bd63e79f1eeea1a072e6e200955bde5710785737d3699b6271b05b46213bbb58f6d6b738af5bd355780663e26de13e286c64e67105d8b75d7f832e5ef4
+  checksum: 7412ba8549e9d30d3050654b5db01e7c39bca71c50a2157b48d6d151b052ae4af03c5b2bda20e06d237ae891c05f6f6697a428c731cadad89b6e3c538b7bd2eb
   languageName: node
   linkType: hard
 
@@ -3892,16 +3892,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"maplibre-gl@npm:^6.18.0":
-  version: 6.18.0
-  resolution: "maplibre-gl@npm:6.18.0"
+"maplibre-gl@npm:^6.19.0":
+  version: 6.19.0
+  resolution: "maplibre-gl@npm:6.19.0"
   dependencies:
     "@mapbox/point-geometry": ^1.1.0
     "@mapbox/tiny-sdf": ^2.3.0
     "@mapbox/unitbezier": ^1.0.0
     "@mapbox/vector-tile": ^3.0.0
-    "@maplibre/geojson-vt": ^6.3.0
-    "@maplibre/maplibre-gl-style-spec": ^26.6.0
+    "@maplibre/geojson-vt": ^6.3.1
+    "@maplibre/maplibre-gl-style-spec": ^26.8.0
     "@maplibre/mlt": ^1.3.0
     "@maplibre/vt-pbf": ^4.3.3
     "@types/geojson": ^7946.0.16
@@ -3914,7 +3914,8 @@ __metadata:
     potpack: ^2.1.0
     quickselect: ^3.0.0
     tinyqueue: ^3.0.0
-  checksum: c1d277bec0d80015ee78dc02d84b22ccf41710e2cb108db1fd24fc7332669597aa7d2d2f8b847a196fa78992abd0c964b9e062bf2bbbb5091130ce5bd9cb030b
+    zustand: ^5.1.0
+  checksum: 8d5f9ad80d6ef56d865a8906faf74fe2cd81dd257df6d4eee66efbc1be10eb2aaf6a00d580de9dca8913be72d311b6662a32c79e2e10987573cc7cd0b28bb767
   languageName: node
   linkType: hard
 
@@ -5312,7 +5313,7 @@ __metadata:
     eslint: ^10
     eslint-config-next: 16.4.6
     i18next: ^27.1.1
-    maplibre-gl: ^6.18.0
+    maplibre-gl: ^6.19.0
     next: ^15.5.28
     react: 19.2.0
     react-dom: 19.2.0
@@ -5458,5 +5459,26 @@ __metadata:
     use-sync-external-store:
       optional: true
   checksum: 9b660a4cd510f1c0512a71cecbe6a03ce0c353da93391c83dbc4d4904d7d1b45ecf44791e235bea514450ee50ff771cabf45a9a49edeec44a5886a5cdf1a7d3d
+  languageName: node
+  linkType: hard
+
+"zustand@npm:^5.1.0":
+  version: 5.1.0
+  resolution: "zustand@npm:5.1.0"
+  peerDependencies:
+    "@types/react": ">=18.0.0"
+    immer: ">=9.0.6"
+    react: ">=18.0.0"
+    use-sync-external-store: ">=1.2.0"
+  peerDependenciesMeta:
+    "@types/react":
+      optional: true
+    immer:
+      optional: true
+    react:
+      optional: true
+    use-sync-external-store:
+      optional: true
+  checksum: c2fc54e4a8c4292508a67179f4cea198efa8ecd3b634e0ef384f78d3e15519fc27ed44052d8128c5f331b340d566b2a6c0747222951bc63bf891397354c7a61f
   languageName: node
   linkType: hard
