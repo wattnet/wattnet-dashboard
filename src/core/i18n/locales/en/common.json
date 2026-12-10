@@ -32,11 +32,11 @@
         "title": "Assessment Scope",
         "lifeCycle": {
           "label": "Life Cycle",
-          "tooltip": "Includes all emissions and water use across the full life of the technology — manufacturing, operation and decommissioning."
+          "tooltip": "Includes all emissions and water consumption across the full life of the technology — manufacturing, operation and decommissioning."
         },
         "operational": {
           "label": "Operational",
-          "tooltip": "Only direct emissions and water use during electricity generation, excluding manufacturing and infrastructure."
+          "tooltip": "Only direct emissions and water consumption during electricity generation, excluding manufacturing and infrastructure."
         }
       },
       "flowTracing": {
