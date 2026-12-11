@@ -25,6 +25,8 @@
 
 `wattnet-dashboard` is the web interface of the Wattnet platform, available at [dashboard.wattnet.eu](https://dashboard.wattnet.eu). It shows the carbon and water footprint of the electricity consumed in each European zone on an interactive map, together with the time series behind each value.
 
+![Map of the carbon footprint of electricity across Europe](docs/screenshots/map.png)
+
 ## Overview
 
 The dashboard is a [Next.js](https://nextjs.org/) application written in TypeScript. It does not compute any metric itself: it asks the Wattnet API for them. There are two layers of requests, and it helps to keep them apart:
