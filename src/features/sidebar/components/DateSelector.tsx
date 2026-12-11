@@ -69,7 +69,7 @@ const TOOLTIP_PROPS = {
         bgcolor: "color-mix(in srgb, var(--color-background) 55%, #000)",
         border:
           "1px solid color-mix(in srgb, var(--color-border) 70%, transparent)",
-        borderRadius: "6px",
+        borderRadius: "8px",
         px: 1,
         py: 0.6,
         boxShadow: "0 4px 12px rgba(0,0,0,0.4)",
@@ -92,7 +92,7 @@ function Kbd({ children }: { children: ReactNode }) {
         px: "5px",
         py: "1px",
         ml: 0.75,
-        borderRadius: "4px",
+        borderRadius: "8px",
         border: "1px solid rgba(255,255,255,0.22)",
         bgcolor: "rgba(255,255,255,0.10)",
         fontFamily: "monospace",
@@ -523,7 +523,7 @@ export default function DateSelector({
       <Box>
         <Box
           sx={{
-            borderRadius: calOpen ? "16px" : "999px",
+            borderRadius: calOpen ? "12px" : "999px",
             border: `1px solid ${calOpen ? BORDER_OPEN : BORDER}`,
             bgcolor: calOpen ? ACCENT_BG : "transparent",
             transition: "background-color 0.18s, border-color 0.18s",

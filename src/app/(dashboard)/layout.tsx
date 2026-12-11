@@ -199,7 +199,7 @@ function getChipSx(key: ChipKey, colors: Record<string, string>) {
     bgcolor: c.bg,
     color: c.color,
     border: `1px ${"dashed" in c && c.dashed ? "dashed" : "solid"} ${c.border}`,
-    borderRadius: "99px",
+    borderRadius: "999px",
     "& .MuiChip-label": { px: 1.1 },
   };
 }
@@ -247,7 +247,7 @@ function DragHandle() {
         sx={{
           width: 36,
           height: 4,
-          borderRadius: 2,
+          borderRadius: "8px",
           bgcolor: DRAG_HANDLE,
         }}
       />
@@ -1080,7 +1080,7 @@ function MobileTopSheet({
         height: expanded ? "100vh" : `${MOBILE_TOP_BAR_H}px`,
         ...panelSx,
         borderBottom: `1px solid ${BORDER}`,
-        borderRadius: expanded ? "0 0 16px 16px" : 0,
+        borderRadius: expanded ? "0 0 12px 12px" : 0,
         zIndex: 20,
         display: "flex",
         flexDirection: "column",
@@ -1293,7 +1293,7 @@ function MobileBottomSheet() {
         height: sheetHeight,
         ...panelSx,
         borderTop: isVisible ? `1px solid ${BORDER}` : "none",
-        borderRadius: "16px 16px 0 0",
+        borderRadius: "12px 12px 0 0",
         zIndex: 20,
         display: "flex",
         flexDirection: "column",
@@ -1336,7 +1336,7 @@ function MobileBottomSheet() {
                 cursor: "grab",
               }}
             >
-              <Box sx={{ width: 36, height: 3, borderRadius: 2, bgcolor: "rgba(255,255,255,0.18)" }} />
+              <Box sx={{ width: 36, height: 3, borderRadius: "999px", bgcolor: "rgba(255,255,255,0.18)" }} />
             </Box>
 
             {/* Header */}

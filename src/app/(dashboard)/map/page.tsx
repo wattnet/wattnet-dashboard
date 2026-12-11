@@ -423,7 +423,7 @@ function MapContent() {
                 color: "var(--color-background)",
                 px: 1.5,
                 py: 0.75,
-                borderRadius: 1,
+                borderRadius: "8px",
                 fontSize: 12,
               }}
             >
@@ -492,7 +492,7 @@ function MapContent() {
                 color: "var(--color-background)",
                 px: 1.5,
                 py: 0.75,
-                borderRadius: 1,
+                borderRadius: "8px",
                 fontSize: 12,
               }}
             >

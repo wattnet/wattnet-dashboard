@@ -31,7 +31,7 @@ const segmentedSx = {
     flex: 1,
     py: 0.75,
     fontSize: 13,
-    fontWeight: 600,
+    fontWeight: 500,
     color: TEXT_MID,
     textTransform: "none",
     borderColor: `${BORDER} !important`,

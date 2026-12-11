@@ -30,7 +30,7 @@ export default function Legend({
         bgcolor: PANEL_BG,
         backdropFilter: BACKDROP,
         WebkitBackdropFilter: BACKDROP,
-        borderRadius: "10px",
+        borderRadius: "12px",
         px: 1.5,
         py: 1.25,
         width: 280,
@@ -59,7 +59,7 @@ export default function Legend({
       <Box
         sx={{
           height: 10,
-          borderRadius: 4,
+          borderRadius: "999px",
           mb: 0.6,
           background: `linear-gradient(to right, ${legendColors.join(", ")})`,
         }}

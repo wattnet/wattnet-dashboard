@@ -164,7 +164,7 @@ export default function GlobalTag({ title }: GlobalTagProps) {
         gap: 1.5,
         px: 1.75,
         py: 1,
-        borderRadius: 10,
+        borderRadius: "999px",
         bgcolor: PANEL_BG,
         backdropFilter: "blur(8px)",
         WebkitBackdropFilter: "blur(8px)",
