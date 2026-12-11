@@ -9,8 +9,8 @@
   --color-border: var(--border-color);
 
   /* Fonts */
-  --font-sans: "Red Hat Text", system-ui, sans-serif;
-  --font-display: "Red Hat Display", system-ui, sans-serif;
+  --font-sans: var(--font-red-hat-text), system-ui, sans-serif;
+  --font-display: var(--font-red-hat-display), system-ui, sans-serif;
 }
 
 /* Dark Mode (default) */
@@ -81,7 +81,7 @@ body {
     var(--color-foreground) 15%,
     transparent
   );
-  border-radius: 10px;
+  border-radius: 999px;
   border: 2px solid transparent;
   background-clip: padding-box;
 }

@@ -41,7 +41,7 @@ function injectPopupStyles(currentPalette: ThemePalette) {
       border-radius: 12px;
       padding: 0;
       box-shadow: 0 8px 32px color-mix(in srgb, var(--color-background) 3s0%, transparent);
-      font-family: "Red Hat Text", system-ui, sans-serif;
+      font-family: var(--font-sans);
       overflow: hidden;
       width: max-content;
     }
@@ -70,9 +70,9 @@ function injectPopupStyles(currentPalette: ThemePalette) {
 
     .wn-chip {
       display: inline-flex; align-items: center; height: 24px;
-      padding: 0 9px; border-radius: 99px;
+      padding: 0 9px; border-radius: 999px;
       font-size: 11px; font-weight: 600; line-height: 1; white-space: nowrap;
-      font-family: "Red Hat Text", system-ui, sans-serif;
+      font-family: var(--font-sans);
     }
 
     .wn-chip-final      { background: color-mix(in srgb, ${currentPalette.chipColors.final} 13%, transparent); border: 1px solid color-mix(in srgb, ${currentPalette.chipColors.final} 35%, transparent); color: ${currentPalette.chipColors.final}; }
