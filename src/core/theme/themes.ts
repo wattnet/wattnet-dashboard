@@ -198,7 +198,7 @@ export const THEMES: Record<'dark' | 'light' | 'colorblind', ThemePalette> = {
   light: {
     mode: 'light',
     colors: {
-      primary: '#70a01b',
+      primary: '#4a8118',
       secondary: '#3a78e0',
       background: '#EAEDF0',
       panelBg: '#ffffff',

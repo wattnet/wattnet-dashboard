@@ -28,7 +28,7 @@
 [data-theme="light"] {
   --bg: #eaedf0;
   --text-primary: #0f172a;
-  --primary: #70a01b;
+  --primary: #4a8118;
   --secondary: #3a78e0;
   --panel-bg: rgba(255, 255, 255, 0.84);
   --border-color: rgba(0, 0, 0, 0.2);
@@ -92,4 +92,22 @@ body {
     var(--color-foreground) 30%,
     transparent
   );
+}
+
+/* Keyboard focus. The MUI selector is needed because ButtonBase removes the outline. */
+:focus-visible,
+.MuiButtonBase-root:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::after,
+  ::before {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
