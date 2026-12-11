@@ -393,7 +393,7 @@ export default function DateSelector({
               sx={{
                 color: TEXT_DIM,
                 p: "5px",
-                borderRadius: "6px",
+                borderRadius: "999px",
                 "&:hover": { color: TEXT_HI, bgcolor: HOVER_BG },
               }}
             >
@@ -421,7 +421,7 @@ export default function DateSelector({
               sx={{
                 color: isPlaying ? ACCENT : TEXT_DIM,
                 p: "5px",
-                borderRadius: "6px",
+                borderRadius: "999px",
                 transition: "color 0.18s, filter 0.18s",
                 filter: isPlaying
                   ? "drop-shadow(0 0 4px color-mix(in srgb, var(--color-primary) 65%, transparent))"
@@ -459,7 +459,7 @@ export default function DateSelector({
               sx={{
                 color: TEXT_DIM,
                 p: "5px",
-                borderRadius: "6px",
+                borderRadius: "999px",
                 "&:hover": { color: TEXT_HI, bgcolor: HOVER_BG },
               }}
             >
@@ -523,7 +523,7 @@ export default function DateSelector({
       <Box>
         <Box
           sx={{
-            borderRadius: "6px",
+            borderRadius: calOpen ? "16px" : "999px",
             border: `1px solid ${calOpen ? BORDER_OPEN : BORDER}`,
             bgcolor: calOpen ? ACCENT_BG : "transparent",
             transition: "background-color 0.18s, border-color 0.18s",
@@ -641,7 +641,7 @@ export default function DateSelector({
                 "& .MuiPickersArrowSwitcher-button": {
                   color: TEXT_DIM,
                   padding: "4px",
-                  borderRadius: "4px",
+                  borderRadius: "999px",
                   "&:hover": { bgcolor: HOVER_BG, color: TEXT_HI },
                 },
 
@@ -659,7 +659,7 @@ export default function DateSelector({
                   fontWeight: 500,
                   width: 32,
                   height: 32,
-                  borderRadius: "10px",
+                  borderRadius: "50%",
                   color: TEXT_DIM,
                   transition: "background-color 0.1s, color 0.1s",
                   "&:hover": { bgcolor: HOVER_BG, color: TEXT_HI },

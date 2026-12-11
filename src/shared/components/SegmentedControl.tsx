@@ -36,6 +36,16 @@ const segmentedSx = {
     textTransform: "none",
     borderColor: `${BORDER} !important`,
     transition: "all 0.15s",
+    borderRadius: "999px",
+    "&.MuiToggleButtonGroup-middleButton": { borderRadius: 0 },
+    "&.MuiToggleButtonGroup-firstButton": {
+      borderTopRightRadius: 0,
+      borderBottomRightRadius: 0,
+    },
+    "&.MuiToggleButtonGroup-lastButton": {
+      borderTopLeftRadius: 0,
+      borderBottomLeftRadius: 0,
+    },
     "&.Mui-selected": {
       bgcolor: "color-mix(in srgb, var(--color-primary) 13%, transparent)",
       color: ACCENT,

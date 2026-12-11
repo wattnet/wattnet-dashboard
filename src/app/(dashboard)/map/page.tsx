@@ -62,7 +62,7 @@ const zoomBtnSx = {
   backdropFilter: BACKDROP,
   WebkitBackdropFilter: BACKDROP,
   border: `1px solid ${BORDER}`,
-  borderRadius: "8px",
+  borderRadius: "999px",
   color: BTN_COLOR,
   "&:hover": { color: BTN_HOVER_COLOR, bgcolor: BTN_HOVER_BG },
 };

@@ -20,7 +20,7 @@ const btnSx = {
   backdropFilter: "blur(20px)",
   WebkitBackdropFilter: "blur(20px)",
   border: "1px solid var(--color-border)",
-  borderRadius: "8px",
+  borderRadius: "999px",
   color: "color-mix(in srgb, var(--color-foreground) 60%, transparent)",
   "&:hover": {
     color: "var(--color-foreground)",

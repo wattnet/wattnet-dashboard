@@ -104,7 +104,7 @@ function LinksBar() {
     <Box
       sx={{
         display: "flex",
-        borderRadius: 1.5,
+        borderRadius: "999px",
         border: `1px solid ${LINK_BORDER}`,
         bgcolor: LINK_BG,
         overflow: "hidden",
@@ -477,7 +477,7 @@ function SidebarViews() {
           gap: 1.25,
           px: 1.5,
           py: 1,
-          borderRadius: "5px",
+          borderRadius: "999px",
           bgcolor: VIEW_BG,
           border: `1px solid ${VIEW_BORDER}`,
           cursor: "default",
@@ -637,7 +637,7 @@ export function MobileSidebarContent() {
             gap: 1.25,
             px: 1.5,
             py: 1,
-            borderRadius: "5px",
+            borderRadius: "999px",
             bgcolor: VIEW_BG,
             border: `1px solid ${VIEW_BORDER}`,
             cursor: "default",
